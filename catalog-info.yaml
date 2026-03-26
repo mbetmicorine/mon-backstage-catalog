@@ -4,6 +4,6 @@ metadata:
   name: mon-premier-composant
   description: "Mon premier composant dans Backstage"
 spec:
-  type: service
+  type: component
   lifecycle: experimental
   owner: mbetmicorine
